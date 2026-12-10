@@ -822,7 +822,7 @@ Adapter `codex-app`:
 |---|---|
 | Adapter ID | `recur` (`bench/adapters/recur.ts`) |
 | Maker, URL | recur.build, https://recur.build |
-| Version | 0.7.2 (calibrated and gated). Publish the app binary SHA-256 |
+| Version | 0.9.0 (calibrated and gated). Publish the app binary SHA-256 |
 | Family | NATIVE (Rust, GPUI) |
 | Data to move aside | `~/Library/Application Support/Recur`, `~/.recur` (task worktrees) |
 | Processes | `recur` (app), `recur-cli` (short-lived); agents are `claude`, `codex` |
